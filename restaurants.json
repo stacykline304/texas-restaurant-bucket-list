@@ -38,5 +38,36 @@
     "lat": 32.910583,
     "lon": -96.627845,
     "url": "https://www.google.com/maps/search/?api=1&query=Meshack's%20Bar-B-Que%20240%20E%20Ave%20B%20Garland%20TX"
+  },
+  {
+    "id": "1845-flower-mound",
+    "name": "1845 Taste Texas",
+    "city": "Flower Mound",
+    "cuisine": "Texas steakhouse",
+    "address": "2401 Lakeside Pkwy #150",
+    "lat": 32.994,
+    "lon": -97.035,
+    "url": "https://www.google.com/maps/search/?api=1&query=1845%20Taste%20Texas%202401%20Lakeside%20Pkwy%20%23150%20Flower%20Mound%20TX&query_place_id=ChIJt68xAS0tTIYRFCJz7aGsrAk",
+    "coordinate_accuracy": "approximate"
+  },
+  {
+    "id": "bartonville-store",
+    "name": "The Bartonville Store",
+    "city": "Bartonville",
+    "cuisine": "New American, Wagyu",
+    "address": "96 McMakin Rd",
+    "lat": 33.074032,
+    "lon": -97.131775,
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Bartonville%20Store%2096%20McMakin%20Rd%20Bartonville%20TX"
+  },
+  {
+    "id": "blue-bonnet-marble-falls",
+    "name": "Blue Bonnet Cafe",
+    "city": "Marble Falls",
+    "cuisine": "Southern comfort food, breakfast, pies",
+    "address": "211 N US Hwy 281",
+    "lat": 30.570812,
+    "lon": -98.275993,
+    "url": "https://www.google.com/maps/search/?api=1&query=Blue%20Bonnet%20Cafe%20211%20N%20US%20Hwy%20281%20Marble%20Falls%20TX&query_place_id=ChIJpRtnHO4cW4YRP4XniCmWTVc"
   }
 ]
