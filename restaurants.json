@@ -1,0 +1,42 @@
+[
+  {
+    "id": "herds-jacksboro",
+    "name": "Herd's Burgers",
+    "city": "Jacksboro",
+    "cuisine": "Hamburgers",
+    "address": "401 N Main St",
+    "lat": 33.221924,
+    "lon": -98.159215,
+    "url": "https://www.google.com/maps/search/?api=1&query=Herd's%20Burgers%20401%20N%20Main%20St%20Jacksboro%20TX"
+  },
+  {
+    "id": "kincaids-camp-bowie",
+    "name": "Kincaid's Hamburgers",
+    "city": "Fort Worth",
+    "cuisine": "Hamburgers",
+    "address": "4901 Camp Bowie Blvd",
+    "lat": 32.735,
+    "lon": -97.392,
+    "url": "https://www.google.com/maps/search/?api=1&query=Kincaid's%20Hamburgers%204901%20Camp%20Bowie%20Blvd%20Fort%20Worth%20TX"
+  },
+  {
+    "id": "mr-frosty-denton",
+    "name": "Mr. Frosty's",
+    "city": "Denton",
+    "cuisine": "Hamburgers, ice cream",
+    "address": "1002 Fort Worth Dr",
+    "lat": 33.194595,
+    "lon": -97.140533,
+    "url": "https://www.google.com/maps/search/?api=1&query=Mr.%20Frosty's%201002%20Fort%20Worth%20Dr%20Denton%20TX"
+  },
+  {
+    "id": "meshacks-garland",
+    "name": "Meshack's Bar-B-Que",
+    "city": "Garland",
+    "cuisine": "Texas BBQ",
+    "address": "240 E Ave B",
+    "lat": 32.910583,
+    "lon": -96.627845,
+    "url": "https://www.google.com/maps/search/?api=1&query=Meshack's%20Bar-B-Que%20240%20E%20Ave%20B%20Garland%20TX"
+  }
+]
