@@ -79,5 +79,15 @@
     "lat": 32.5676332969,
     "lon": -97.3813034519,
     "url": "https://www.google.com/maps/search/?api=1&query=Nicky%20D's%201605%20FM%201187%20Crowley%20TX%2076036"
+  },
+  {
+    "id": "smokey-beards-fort-worth",
+    "name": "Smokey Beards BBQ",
+    "city": "Fort Worth",
+    "cuisine": "Texas BBQ, Halal",
+    "address": "3124 E Belknap St #230",
+    "lat": 32.772918,
+    "lon": -97.301842,
+    "url": "https://www.google.com/maps/search/?api=1&query=Smokey%20Beards%20BBQ%203124%20E%20Belknap%20St%20Fort%20Worth%20TX%2076111"
   }
 ]
