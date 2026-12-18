@@ -69,5 +69,15 @@
     "lat": 30.570812,
     "lon": -98.275993,
     "url": "https://www.google.com/maps/search/?api=1&query=Blue%20Bonnet%20Cafe%20211%20N%20US%20Hwy%20281%20Marble%20Falls%20TX&query_place_id=ChIJpRtnHO4cW4YRP4XniCmWTVc"
+  },
+  {
+    "id": "nicky-ds-crowley",
+    "name": "Nicky D's",
+    "city": "Crowley",
+    "cuisine": "Hamburgers, American",
+    "address": "1605 W FM 1187",
+    "lat": 32.5676332969,
+    "lon": -97.3813034519,
+    "url": "https://www.google.com/maps/search/?api=1&query=Nicky%20D's%201605%20FM%201187%20Crowley%20TX%2076036"
   }
 ]
