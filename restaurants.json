@@ -89,5 +89,15 @@
     "lat": 32.772918,
     "lon": -97.301842,
     "url": "https://www.google.com/maps/search/?api=1&query=Smokey%20Beards%20BBQ%203124%20E%20Belknap%20St%20Fort%20Worth%20TX%2076111"
+  },
+  {
+    "id": "jaspers-bbq-waco",
+    "name": "Jasper's BBQ",
+    "city": "Waco",
+    "cuisine": "Texas BBQ",
+    "address": "105 Clifton St",
+    "lat": 31.5733452,
+    "lon": -97.1177919,
+    "url": "https://www.google.com/maps/search/?api=1&query=Jasper's%20BBQ%20105%20Clifton%20St%20Waco%20TX%2076704"
   }
 ]
