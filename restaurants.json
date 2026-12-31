@@ -99,5 +99,15 @@
     "lat": 31.5733452,
     "lon": -97.1177919,
     "url": "https://www.google.com/maps/search/?api=1&query=Jasper's%20BBQ%20105%20Clifton%20St%20Waco%20TX%2076704"
+  },
+  {
+    "id": "health-camp-waco",
+    "name": "Health Camp Burgers and Shakes",
+    "city": "Waco",
+    "cuisine": "Hamburgers, shakes and malts",
+    "address": "2601 Circle Rd",
+    "lat": 31.524866,
+    "lon": -97.1319294,
+    "url": "https://www.google.com/maps/search/?api=1&query=Health%20Camp%20Burgers%20and%20Shakes%202601%20Circle%20Rd%20Waco%20TX%2076706"
   }
 ]
