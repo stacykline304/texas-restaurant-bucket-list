@@ -109,5 +109,16 @@
     "lat": 31.524866,
     "lon": -97.1319294,
     "url": "https://www.google.com/maps/search/?api=1&query=Health%20Camp%20Burgers%20and%20Shakes%202601%20Circle%20Rd%20Waco%20TX%2076706"
+  },
+  {
+    "id": "enzos-deli-plano",
+    "name": "Enzo's Deli & Imports",
+    "city": "Plano",
+    "cuisine": "Italian deli, sandwiches",
+    "address": "4017 Preston Rd #535",
+    "lat": 33.051,
+    "lon": -96.795,
+    "coordinate_accuracy": "approximate",
+    "url": "https://www.google.com/maps/search/?api=1&query=Enzo's%20Deli%20%26%20Imports%204017%20Preston%20Rd%20%23535%20Plano%20TX%2075093"
   }
 ]
